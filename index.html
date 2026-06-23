@@ -1,0 +1,465 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>INDICOM TEKNOLOGI SOLUTION | Innovative &amp; Collaborative</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-lowest": "#ffffff",
+                      "outline-variant": "#bbc9cc",
+                      "surface": "#f4fafc",
+                      "error-container": "#ffdad6",
+                      "on-secondary-container": "#27308a",
+                      "on-background": "#161d1e",
+                      "secondary-fixed": "#e0e0ff",
+                      "surface-container-high": "#e3e9eb",
+                      "border-neutral": "#E0E6ED",
+                      "on-primary": "#ffffff",
+                      "surface-tint": "#006876",
+                      "tertiary-fixed": "#ffdcc2",
+                      "surface-container-low": "#eff5f6",
+                      "on-error": "#ffffff",
+                      "primary": "#006876",
+                      "primary-container": "#00bcd4",
+                      "on-secondary": "#ffffff",
+                      "inverse-surface": "#2b3133",
+                      "on-primary-fixed": "#001f25",
+                      "secondary-fixed-dim": "#bdc2ff",
+                      "on-secondary-fixed-variant": "#343d96",
+                      "cta-red": "#D32F2F",
+                      "surface-container": "#e9eff0",
+                      "on-error-container": "#93000a",
+                      "tertiary-fixed-dim": "#ffb77b",
+                      "on-surface-variant": "#3c494c",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-highest": "#dde3e5",
+                      "on-surface": "#161d1e",
+                      "primary-fixed": "#a1efff",
+                      "background": "#f4fafc",
+                      "on-secondary-fixed": "#000767",
+                      "inverse-on-surface": "#ecf2f3",
+                      "outline": "#6c797c",
+                      "tech-dark-gray": "#263238",
+                      "on-primary-container": "#004650",
+                      "on-tertiary-container": "#633400",
+                      "primary-fixed-dim": "#44d8f1",
+                      "tertiary-container": "#f19640",
+                      "error": "#ba1a1a",
+                      "on-tertiary-fixed": "#2e1500",
+                      "secondary": "#4c56af",
+                      "surface-dim": "#d5dbdd",
+                      "surface-variant": "#dde3e5",
+                      "secondary-container": "#959efd",
+                      "surface-light": "#F5F7FA",
+                      "inverse-primary": "#44d8f1",
+                      "on-tertiary-fixed-variant": "#6d3a00",
+                      "tertiary": "#8f4e00",
+                      "surface-bright": "#f4fafc",
+                      "on-primary-fixed-variant": "#004e59"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "container-max": "1200px",
+                      "stack-md": "16px",
+                      "section-padding-mobile": "60px",
+                      "section-padding-desktop": "100px",
+                      "stack-sm": "8px",
+                      "stack-lg": "32px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "body-lg": ["Inter"],
+                      "body-md": ["Inter"],
+                      "headline-md": ["Montserrat"],
+                      "display-hero": ["Montserrat"],
+                      "label-caps": ["Inter"],
+                      "headline-lg-mobile": ["Montserrat"],
+                      "headline-lg": ["Montserrat"]
+              },
+              "fontSize": {
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "display-hero": ["56px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .partner-logo-grayscale {
+            filter: grayscale(100%);
+            opacity: 0.6;
+            transition: all 0.3s ease;
+        }
+        .partner-logo-grayscale:hover {
+            filter: grayscale(0%);
+            opacity: 1;
+            transform: scale(1.05);
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(224, 230, 237, 0.5);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at 70% 30%, rgba(0, 188, 212, 0.1) 0%, transparent 50%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- Header / TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-md shadow-sm border-b border-border-neutral">
+<nav class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<img alt="INDICOM TEKNOLOGI SOLUTION Logo" class="h-10 w-auto object-contain" src="logo.png">
+<!-- <span class="hidden lg:block font-headline-md text-headline-md font-bold text-primary">INDICOM</span> -->
+</div>
+<div class="hidden md:flex items-center gap-stack-lg">
+<a class="text-primary font-bold border-b-2 border-primary font-body-md transition-colors duration-200" href="#home">Home</a>
+<a class="text-on-surface-variant hover:text-primary font-body-md transition-colors duration-200" href="#about">About Us</a>
+<a class="text-on-surface-variant hover:text-primary font-body-md transition-colors duration-200" href="#solutions">Solutions</a>
+<a class="text-on-surface-variant hover:text-primary font-body-md transition-colors duration-200" href="#products">Products</a>
+<a class="text-on-surface-variant hover:text-primary font-body-md transition-colors duration-200" href="#partners">Partners</a>
+<a class="text-on-surface-variant hover:text-primary font-body-md transition-colors duration-200" href="#contact">Contact</a>
+</div>
+<a class="bg-cta-red text-on-primary px-6 py-3 rounded-lg font-bold text-body-md hover:scale-105 transition-transform" href="https://wa.me/6287848318929" target="_blank">
+                Get Quote
+            </a>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="pt-32 pb-section-padding-desktop hero-gradient relative overflow-hidden transition-all duration-1000 opacity-100 translate-y-0" id="home">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 lg:grid-cols-2 gap-stack-lg items-center">
+<div class="z-10">
+<h1 class="font-display-hero text-display-hero text-primary mb-6 animate-fade-in">
+                        Innovative &amp; Collaborative
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
+                        Mitra Terpercaya dan Terdepan dalam Penyediaan Solusi Pengadaan IT, Furnitur, dan Kebutuhan Kantor Anda di Jawa Barat.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<a class="bg-primary-container text-on-primary-container px-8 py-4 rounded-xl font-bold flex items-center gap-2 hover:shadow-lg hover:shadow-primary-container/20 transition-all" href="#solutions">
+                            Lihat Solusi Kami
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+<a class="border-2 border-secondary text-secondary px-8 py-4 rounded-xl font-bold hover:bg-secondary/5 transition-all" href="#about">
+                            Tentang Kami
+                        </a>
+</div>
+</div>
+<div class="relative hidden lg:block">
+<div class="w-full h-[500px] rounded-full overflow-hidden shadow-2xl relative z-10 border-8 border-white">
+<div class="w-full h-full bg-cover bg-center" data-alt="A high-tech modern office space in Bandung, Indonesia, featuring professional IT infrastructure and collaborative meeting rooms. The lighting is bright and clean with cyan and white accents to reflect the INDICOM brand identity. The mood is professional, efficient, and technologically advanced, suggesting a corporate yet innovative partner." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBWCOXZHrLzZMOc6xIwXusrNyQrcD-ivotC48cU7C7ESfpaxl_2-P7ssCisS1w0F9e2aBhAfaormXB_i5e-n3t6TcNg9aFh8BKayJbFYhOwEKM9ILvEMJoMi7l_Z3dphAu4hrRxaD_E1eBRjBMkXNVRy7u5uIYfSAZkX68UP3Vzk45purLc3vyAHMi7UaEKd1_i7UxOpgkojCukgfs16ezQEF-3mk8hdwm9jtQb1USMWY-EP1XvZHLcf_biNVr8BPmlr0UVUwdY8HU')"></div>
+</div>
+<div class="absolute -bottom-10 -left-10 w-48 h-48 bg-primary-container/20 rounded-full blur-3xl"></div>
+<div class="absolute -top-10 -right-10 w-64 h-64 bg-secondary-container/20 rounded-full blur-3xl"></div>
+</div>
+</div>
+</section>
+<!-- About Us Section -->
+<section class="py-section-padding-desktop bg-surface-light transition-all duration-1000 opacity-100 translate-y-0" id="about">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+<div>
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-widest block mb-4">Since 2024</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">Membangun Masa Depan Lewat Kolaborasi</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                            CV. INDICOM TEKNOLOGI SOLUTION adalah perusahan yang bergerak di bidang perdagangan besar berbagai macam barang untuk mendukung operasional pemerintahan dan swasta. Berlokasi di Bandung, kami fokus pada kualitas, transparansi, dan kepuasan pelanggan.
+                        </p>
+<div class="grid grid-cols-2 gap-stack-md mt-10">
+<div class="p-6 bg-white rounded-xl shadow-sm border border-border-neutral">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">visibility</span>
+<h4 class="font-bold mb-2">Visi</h4>
+<p class="text-sm opacity-80">Menjadi mitra pengadaan terdepan dengan integrasi teknologi tinggi.</p>
+</div>
+<div class="p-6 bg-white rounded-xl shadow-sm border border-border-neutral">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">rocket_launch</span>
+<h4 class="font-bold mb-2">Misi</h4>
+<p class="text-sm opacity-80">Memberikan produk berkualitas tepat waktu dengan layanan purna jual terbaik.</p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-6">
+<div class="p-8 bg-primary text-white rounded-2xl transform md:translate-y-12">
+<h3 class="text-3xl font-bold mb-4">Values</h3>
+<p class="opacity-90">Fondasi utama dalam setiap layanan yang kami berikan kepada mitra.</p>
+</div>
+<div class="p-8 glass-card rounded-2xl border-l-4 border-primary">
+<h4 class="font-bold text-primary mb-2">Professionalism</h4>
+<p class="text-sm">Dedikasi tinggi dalam pengerjaan setiap proyek pengadaan.</p>
+</div>
+</div>
+<div class="space-y-6">
+<div class="p-8 glass-card rounded-2xl border-l-4 border-secondary">
+<h4 class="font-bold text-secondary mb-2">Integrity</h4>
+<p class="text-sm">Kejujuran dan transparansi dalam proses bisnis e-purchasing.</p>
+</div>
+<div class="p-8 glass-card rounded-2xl border-l-4 border-primary-container">
+<h4 class="font-bold text-primary-container mb-2">Collaboration</h4>
+<p class="text-sm">Bertumbuh bersama mitra untuk mencapai efisiensi maksimal.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Solutions & Services -->
+<section class="py-section-padding-desktop bg-white transition-all duration-1000 opacity-100 translate-y-0" id="solutions">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Solusi Terpadu Kami</h2>
+<div class="h-1.5 w-24 bg-primary-container mx-auto mt-4 rounded-full"></div>
+</div>
+<div class="bento-grid">
+<!-- IT Procurement -->
+<div class="group p-8 border border-border-neutral rounded-2xl hover:border-primary-container transition-all hover:shadow-xl bg-surface-container-lowest">
+<div class="w-14 h-14 bg-surface-container flex items-center justify-center rounded-xl mb-6 group-hover:bg-primary-container group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">laptop_mac</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-3">IT Procurement</h3>
+<p class="text-on-surface-variant mb-4">Penyediaan Laptop, PC Desktop, Server, dan Networking Infrastructure berskala korporat.</p>
+</div>
+<!-- Furniture -->
+<div class="group p-8 border border-border-neutral rounded-2xl hover:border-primary-container transition-all hover:shadow-xl bg-surface-container-lowest">
+<div class="w-14 h-14 bg-surface-container flex items-center justify-center rounded-xl mb-6 group-hover:bg-primary-container group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">chair</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-3">Office Furniture</h3>
+<p class="text-on-surface-variant mb-4">Meja, kursi ergonomis, dan sistem penyimpanan arsip untuk kenyamanan kerja.</p>
+</div>
+<!-- Interior Design -->
+<div class="group p-8 border border-border-neutral rounded-2xl hover:border-primary-container transition-all hover:shadow-xl bg-surface-container-lowest">
+<div class="w-14 h-14 bg-surface-container flex items-center justify-center rounded-xl mb-6 group-hover:bg-primary-container group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">format_paint</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-3">Interior Design</h3>
+<p class="text-on-surface-variant mb-4">Layanan renovasi dan desain interior untuk menciptakan ruang kerja inspiratif.</p>
+</div>
+<!-- Photography -->
+<div class="group p-8 border border-border-neutral rounded-2xl hover:border-primary-container transition-all hover:shadow-xl bg-surface-container-lowest">
+<div class="w-14 h-14 bg-surface-container flex items-center justify-center rounded-xl mb-6 group-hover:bg-primary-container group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">photo_camera</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-3">Photography &amp; Video</h3>
+<p class="text-on-surface-variant mb-4">Penyediaan peralatan multimedia profesional untuk dokumentasi dan produksi.</p>
+</div>
+<!-- Sports -->
+<div class="group p-8 border border-border-neutral rounded-2xl hover:border-primary-container transition-all hover:shadow-xl bg-surface-container-lowest">
+<div class="w-14 h-14 bg-surface-container flex items-center justify-center rounded-xl mb-6 group-hover:bg-primary-container group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">sports_basketball</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-3">Sports Equipment</h3>
+<p class="text-on-surface-variant mb-4">Alat olahraga berkualitas untuk kebutuhan fasilitas umum dan institusi pendidikan.</p>
+</div>
+<!-- ATK -->
+<div class="group p-8 border border-border-neutral rounded-2xl hover:border-primary-container transition-all hover:shadow-xl bg-surface-container-lowest">
+<div class="w-14 h-14 bg-surface-container flex items-center justify-center rounded-xl mb-6 group-hover:bg-primary-container group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">print</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-3">Office Supplies</h3>
+<p class="text-on-surface-variant mb-4">Kebutuhan Alat Tulis Kantor (ATK) lengkap dengan sistem supply rutin.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Products & E-Purchasing -->
+<section class="py-section-padding-desktop bg-surface transition-all duration-1000 opacity-100 translate-y-0" id="products">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-stack-lg items-center">
+<div class="lg:col-span-5">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">E-Purchasing Ready</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+                            Kami terintegrasi penuh dengan ekosistem pengadaan barang dan jasa pemerintah Indonesia melalui berbagai platform digital resmi.
+                        </p>
+<div class="flex flex-wrap gap-6">
+<div class="bg-white px-6 py-4 rounded-xl shadow-sm border border-border-neutral flex items-center justify-center font-bold text-primary">
+                                LKPP
+                            </div>
+<div class="bg-white px-6 py-4 rounded-xl shadow-sm border border-border-neutral flex items-center justify-center font-bold text-secondary">
+                                INAPROC
+                            </div>
+<div class="bg-white px-6 py-4 rounded-xl shadow-sm border border-border-neutral flex items-center justify-center font-bold text-cta-red">
+                                Mbizmarket
+                            </div>
+</div>
+</div>
+<div class="lg:col-span-7">
+<div class="grid grid-cols-2 gap-4">
+<div class="h-64 bg-cover bg-center rounded-3xl" data-alt="Close-up of a high-end enterprise server rack with glowing cyan status lights in a data center. Professional clean lighting with focus on technology and reliability. Part of a corporate technology services website." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBKZz5LrUg_fZ11NTmK0aNxKROKFzI8fo5HtMv4v7Mg-_BcAqlZNCQF4slNj459bOoDcqJQS-oYFQx3CqLkct6laur1CFCsHTIpubSJvF7eAUIPlZEeWM11c34PIqXn9r_PaI_8mxB1iGmFdVfrVQ7Pzm_fr_FZ-YuDgm9r22IDx1c8gN8A8bOUom7F4PmxxDWhyAZbel5DgpEnTRvV4igFxz5y5YkANp6TCfG3FzdmzQ5HXtRQ0_03AloDe1TqRJ3qqKOq1qNhtW4')"></div>
+<div class="h-64 bg-cover bg-center rounded-3xl translate-y-8" data-alt="Modern ergonomic office chair and a sleek workspace with dual monitors, representing the office furniture and IT solutions offered by INDICOM. The lighting is natural and professional." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBuZUhjKOi1WZp9RJtnWIwMBut6jG0nt4xZQeJjzQJTIxZWVzITrSWsBtBjVgRbyrMCI4tBsgFy02SUgmrTGrnQ6x1NcLN_vsM4DnAkgbihLSk0LNbkQckpSPVs8m2hqjpCNmp4BLOfH5gMupBaHDJBIkRkdSjWzTws8JLsWBJrx8tB1lSVfXL-DD5bDnzbAzHvhxrGi30UKWumgjcXTxKNXWwbucobD_cKa6DS9hhZJNJEny0X99a97SnXUjqwomrY8MPqL6UH178')"></div>
+<div class="h-64 bg-cover bg-center rounded-3xl -translate-y-4" data-alt="A collection of professional photography and videography gear, including DSLR cameras, lenses, and tripods arranged neatly on a designer table in a bright studio environment." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB8nUUkYthY_92WHjXV-Dh-XB3vLcoG06KYW3rimH3bU0GII7yCfE3cM6ETzhYI7mMyPrhekVeTPXfJ5zhqgkRa38OOqj-HS3vE-6ZkTJpq30wSng8YSwfwmZPWR140lYnafBwvlMrbxU_t-JG-z2cfZY4hL5ncHMNVMxU91dU08FmV92xTrizZmeO9X44g50UOcSN8f4KZZu03mCMYOj3pWtFVVCB_2ULbXBIvr6Q9IEhRiRORvcCN3z8YOK_Fcm4m9xKI88qgc8M')"></div>
+<div class="h-64 bg-cover bg-center rounded-3xl translate-y-4" data-alt="Stack of branded laptops and tablets like Lenovo, Acer, and Asus, showing the breadth of hardware products available through e-purchasing." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA1tUmbBN9egrKGS7Ky7NsNSIYS3tV-JR31wsf8QJITH-5C32oHb6E1WgfZMKOPBDPE3ZXXgYtrLON1pxKZ3okpkCnt1tanPKl518S1VdawTDt8mngONSV0S7LDsaZ5ifpr5wkVuvRyF6jmkvqtNPhy3QogLAoSLNQuK5UFRSaCXU3qE7VRoiOIvO16INdiUnF9934FBuNM-qSHP2yEaNE0zO-uVVGZEyqYegz3mixBWsqt2b2HvPQS-Oz1UM64CPYhJIXuWZ5aBUM')"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Partners Carousel -->
+<section class="py-20 bg-white overflow-hidden transition-all duration-1000 opacity-100 translate-y-0" id="partners">
+<div class="max-w-container-max mx-auto px-gutter text-center mb-12">
+<span class="font-label-caps text-label-caps text-on-surface-variant">TRUSTED BY GLOBAL BRANDS</span>
+</div>
+<div class="flex gap-12 items-center justify-center flex-wrap px-gutter grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition-all duration-500">
+<span class="text-2xl font-bold font-headline-md">ASUS</span>
+<span class="text-2xl font-bold font-headline-md">ACER</span>
+<span class="text-2xl font-bold font-headline-md">LENOVO</span>
+<span class="text-2xl font-bold font-headline-md">YAMAHA</span>
+<span class="text-2xl font-bold font-headline-md">BROTHER</span>
+<span class="text-2xl font-bold font-headline-md">EPSON</span>
+<span class="text-2xl font-bold font-headline-md">POLYTRON</span>
+</div>
+</section>
+<!-- Contact & Management -->
+<section class="py-section-padding-desktop bg-surface-light transition-all duration-1000 opacity-100 translate-y-0" id="contact">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-8">Hubungi Kami</h2>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<h4 class="font-bold">Alamat Kantor</h4>
+<p class="text-on-surface-variant">Komp. Addien Assalam No.23 Ciganitri, Bandung, Jawa Barat.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<h4 class="font-bold">Email Bisnis</h4>
+<p class="text-on-surface-variant">indicombandung@gmail.com</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined">phone_iphone</span>
+</div>
+<div>
+<h4 class="font-bold">WhatsApp Hotline</h4>
+<p class="text-on-surface-variant">+62 878-4831-8929</p>
+</div>
+</div>
+</div>
+<div class="mt-10 p-8 bg-tech-dark-gray text-white rounded-3xl relative overflow-hidden">
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-9xl opacity-10">format_quote</span>
+<p class="italic text-lg mb-4">"Komitmen kami bukan hanya menyediakan barang, tapi membangun solusi berkelanjutan yang mempercepat transformasi digital mitra kami."</p>
+<p class="font-bold">- Management, INDICOM</p>
+</div>
+</div>
+<div class="h-full min-h-[400px] rounded-3xl shadow-lg border-4 border-white overflow-hidden">
+<iframe class="w-full h-full min-h-[400px] border-0" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.388244343544!2d107.6584443!3d-6.9634444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e99999999999%3A0x9999999999999999!2sKomp.%20Addien%20Assalam%20No.23%20Ciganitri%2C%20Bandung%2C%20Jawa%20Barat!5e0!3m2!1sen!2sid!4v1710000000000!5m2!1sen!2sid" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-tech-dark-gray text-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-gutter py-section-padding-desktop grid grid-cols-1 md:grid-cols-3 gap-stack-lg">
+<div class="space-y-4">
+<div class="flex items-center gap-2">
+<img alt="Logo" class="h-8 brightness-0 invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVwJnXzG-plR6NxAf7cnoS9qcKwNj9PjYlQ0Wa_HbZgZNA058-9wOS7Rof5MiKBVfXqhGx9YQuJKaADhyv645kGuezwnfKZ4d66qbyxn5TzseLFkHbITrjZxY30uwUUfM20FgyGpiPDGNMfG1pWXi0ODk-V9lV5O_rULVXksp_3scwwmQJC-4eYLTe7WYvnN6ndq9ewvz9fzAxs4F7ab-m03rN7cJeebx4anaMP-MrDUQ6wSlG2rslwqzMAYHrR961PgVs_Irnac0">
+<span class="font-headline-md text-headline-md font-bold text-white">INDICOM</span>
+</div>
+<p class="opacity-70 text-body-md max-w-xs">Penyedia solusi pengadaan teknologi dan furniture terpercaya untuk masa depan industri Indonesia.</p>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-primary-container">Quick Links</h4>
+<ul class="space-y-2 opacity-80">
+<li class=""><a class="hover:text-primary-container transition-all inline-block hover:translate-x-1" href="#about">About Us</a></li>
+<li class=""><a class="hover:text-primary-container transition-all inline-block hover:translate-x-1" href="#solutions">Solutions</a></li>
+<li class=""><a class="hover:text-primary-container transition-all inline-block hover:translate-x-1" href="#products">Products</a></li>
+<li class=""><a class="hover:text-primary-container transition-all inline-block hover:translate-x-1" href="#contact">Contact Support</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-primary-container">Official Contact</h4>
+<p class="opacity-80 text-sm">Address: Komp. Addien Assalam No.23 Ciganitri</p>
+<p class="opacity-80 text-sm">Email: indicombandung@gmail.com</p>
+<div class="flex gap-4 pt-4">
+<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-primary-container hover:border-transparent transition-all" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-primary-container hover:border-transparent transition-all" href="#"><span class="material-symbols-outlined">chat</span></a>
+</div>
+</div>
+</div>
+<div class="border-t border-white/10 py-8 text-center px-gutter">
+<p class="opacity-60 text-sm">© 2024 CV. INDICOM TEKNOLOGI SOLUTION. All rights reserved.</p>
+<div class="flex justify-center gap-6 mt-4 text-xs opacity-40">
+<a href="#" class="">Privacy Policy</a>
+<a href="#" class="">Terms of Service</a>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Navbar interaction on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-lg', 'bg-surface-container-lowest');
+            } else {
+                header.classList.remove('shadow-lg');
+            }
+        });
+
+        // Simple reveal animation
+        const observerOptions = {
+            threshold: 0.1
+        };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+
+
+</body></html>
